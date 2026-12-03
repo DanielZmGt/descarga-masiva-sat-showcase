@@ -1,0 +1,23 @@
+[project]
+name = "descargasat"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "satcfdi>=4.7",
+    "keyring>=24",
+    "openpyxl>=3.1",
+    "ttkbootstrap>=1.10",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pyinstaller>=6"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["descargasat*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,74 @@
+# =========================================================
+#  SEGURIDAD: NUNCA versionar credenciales / e.firma (FIEL)
+# =========================================================
+# Llaves privadas, certificados y requerimientos de la e.firma
+*.key
+*.cer
+*.req
+# Carpetas y ZIP de FIEL tal como se descargan del SAT
+FIEL_*/
+FIEL_*.zip
+Pistas_*
+Claveprivada_*
+Requerimiento_*
+__MACOSX/
+# Contraseñas / secretos
+*.secret
+secrets.*
+.env
+.env.*
+
+# Scripts de prueba local (referencian rutas de la FIEL del cliente) y su salida
+/smoke_sat.py
+/run_full.py
+/run_years.py
+/progreso.py
+/ver_meta_ret.py
+/_run_local/
+# Scratch del proceso de desarrollo por subagentes
+.superpowers/
+
+# =========================================================
+#  Datos descargados (no van al repositorio)
+# =========================================================
+descargas/
+data/
+output/
+reportes/
+*.sqlite
+*.sqlite3
+*.db
+# Paquetes y metadata crudos entregados por el SAT
+**/_paquetes/
+**/_metadata/
+*.zip
+
+# =========================================================
+#  Python
+# =========================================================
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+build/
+dist/
+.pytest_cache/
+
+# Motor PHP: se reconstruyen, no se versionan (ver php/LEEME.md)
+/php/vendor/
+/php/runtime/
+/php/composer.phar
+.mypy_cache/
+.coverage
+htmlcov/
+
+# =========================================================
+#  Editores / Sistema operativo
+# =========================================================
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store

@@ -1,0 +1,6 @@
+{
+    "require": {
+        "phpcfdi/sat-ws-descarga-masiva": "^1.1",
+        "guzzlehttp/guzzle": "^8.0"
+    }
+}
